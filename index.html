@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SolucionaFix</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>SolucionaFix</h1>
+</header>
+
+<nav>
+<button onclick="showSection('home')">Início</button>
+<button onclick="showSection('money')">Despesas</button>
+<button onclick="showSection('tasks')">Lembretes</button>
+</nav>
+
+<main>
+<section id="home" class="active">
+<h2>Resumo</h2>
+<p>Bem-vindo 👋</p>
+</section>
+
+<section id="money">
+<h2>Despesas</h2>
+<input type="number" id="amount" placeholder="Valor">
+<button onclick="addExpense()">Adicionar</button>
+<ul id="expenseList"></ul>
+</section>
+
+<section id="tasks">
+<h2>Lembretes</h2>
+<input type="text" id="task" placeholder="Novo lembrete">
+<input type="time" id="time">
+<button onclick="addTask()">Adicionar</button>
+<ul id="taskList"></ul>
+</section>
+</main>
+
+<footer>
+<p>By dzinnn</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
